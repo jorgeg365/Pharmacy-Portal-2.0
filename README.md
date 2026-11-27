@@ -133,7 +133,7 @@ PharmacyPortal2/
 
 ## Report and evidence
 
-- [Final PDF report](docs/Pharmacy%20Portal%202.0.pdf)
+- [Final PDF report](docs/Pharmacy_Portal_2.0_Final.pdf)
 - [ER diagram](docs/ER_Diagram.png)
 - [Testing evidence index](screenshots/README.md)
 - [Successful sale confirmation](screenshots/29_Process_Sale_Success.png) and [database verification](screenshots/30_Successful_Sale_Database_Verification.png)
